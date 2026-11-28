@@ -1,4 +1,4 @@
-# <img src="docs/logos/png/nodered.png" alt="Node-RED" width="40" align="absmiddle"> HomeLab Node-RED
+# HomeLab Node-RED <img src="docs/logos/png/nodered.png" alt="Node-RED" width="40" align="right">
 
 Flujos Node-RED para leer datos del inversor Ingecon por Modbus TCP y exponerlos al observability stack.
 
